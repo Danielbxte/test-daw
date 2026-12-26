@@ -1,7 +1,7 @@
 // Service worker: guarda la app para que se abra sin conexión.
 // Las cápsulas no pasan por aquí: la app las guarda ya abiertas en IndexedDB.
-const VERSION = "aaea99f64ae5"
-const ARCHIVOS = ["assets/atkinson-hyperlegible-mono-latin-ext-wght-normal-CXgNM06D.woff2","assets/atkinson-hyperlegible-mono-latin-wght-normal-CoA7y8X5.woff2","assets/atkinson-hyperlegible-next-latin-ext-wght-normal-C6vrW8VD.woff2","assets/atkinson-hyperlegible-next-latin-wght-normal-BcXVPD7q.woff2","assets/index-DmA-KrqB.css","assets/index-KzXM9zCk.js","icono-180.png","icono-192.png","icono-512.png","index.html","manifest.webmanifest"]
+const VERSION = "8630d669ba26"
+const ARCHIVOS = ["assets/atkinson-hyperlegible-mono-latin-ext-wght-normal-CXgNM06D.woff2","assets/atkinson-hyperlegible-mono-latin-wght-normal-CoA7y8X5.woff2","assets/atkinson-hyperlegible-next-latin-ext-wght-normal-C6vrW8VD.woff2","assets/atkinson-hyperlegible-next-latin-wght-normal-BcXVPD7q.woff2","assets/index-BDcJZhsq.js","assets/index-ByCj9Th0.css","icono-180.png","icono-192.png","icono-512.png","index.html","manifest.webmanifest"]
 const CACHE = `test-daw-${VERSION}`
 
 self.addEventListener('install', (e) => {
